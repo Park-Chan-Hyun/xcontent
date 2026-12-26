@@ -71,7 +71,7 @@
 6. **멕시코의 로스카 빵 속 아기 인형** → 초안 19
    - https://mexiconewsdaily.com/lifestyle/food/taste-of-mexico-rosca-de-reyes/
    - https://mexiconewsdaily.com/news/tamales-baby-jesus-mexico-candelaria-traditions/
-   - 메모: 1/6에 인형을 찾은 사람이 2/2에 타말레를 대접하는 풍습은 확인. 큰 빵에 인형이 여러 개 들어간다는 부분은 이번 검색에서 확인하지 못해 게시 전 확인 필요. 1/6 전후 게시 추천
+   - 메모: 1/6에 인형을 찾은 사람이 2/2에 타말레를 대접하는 풍습은 확인. 큰 빵에는 인형이 여러 개 들어간다는 점도 확인(https://theothersideofthetortilla.com/2019/01/rosca-de-reyes/). 1/6 전후 게시 추천
 7. **독일의 'Zu verschenken' 나눔 상자** → 초안 20
    - https://www.thecooldown.com/?p=733521
    - https://crossing.cw.com.tw/article/13263
